@@ -1,0 +1,24 @@
+# Build outputs
+artifacts/
+
+# Maven wrapper
+wrapper/
+mvnw
+mvnw.cmd
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nb-configuration.xml
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
